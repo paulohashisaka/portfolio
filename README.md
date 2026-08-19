@@ -6,73 +6,98 @@ Personal portfolio showcasing selected software engineering projects, technical 
 
 **Portfolio:** https://paulohashisaka.com
 
-## Built With
+## About
+
+I’m a Software Engineer based in Japan, focused on turning real needs into clear, useful, and carefully built digital products.
+
+My background in leadership, recruiting, training, interpretation, and entrepreneurship gives me a broader perspective on people, products, and business—and helps me approach software with strong communication, ownership, and product thinking.
+
+## Tech Stack
 
 - React
-- Vite
 - JavaScript
+- Vite
 - CSS
-- Responsive Design
+- Supabase
+- PostgreSQL
+- Authentication
+- Row Level Security
+- i18n
+- Responsive UI
+- Accessibility
+- GSAP
+- ScrollTrigger
 
-## Featured Work
+## Featured Projects
 
 ### Scheduling App
 
-A bilingual scheduling platform built with React, Supabase, PostgreSQL, authentication, Row Level Security, and database-level protection against double booking.
+A bilingual scheduling platform that centralizes customer booking, availability, authentication, and administrative workflows.
+
+Built with React, Supabase, PostgreSQL, and Row Level Security, including database-level protection against double booking.
+
+**Tech:** React · Vite · Supabase · PostgreSQL · RLS · PT/JP i18n
 
 ### Compile o Futuro
 
-A responsive React experience using GSAP and ScrollTrigger to create an interactive institutional journey while maintaining accessibility.
+A responsive React experience that transforms a complex institutional offering into a clear and memorable user journey.
+
+GSAP and ScrollTrigger are used purposefully to connect learning, community, career, and publishing while maintaining accessibility.
+
+**Tech:** React · JavaScript · GSAP · ScrollTrigger · CSS
 
 ### iMarriage
 
-A real-world digital wedding product integrating RSVP, maps, schedules, guest information, Google Forms, and localStorage.
+A real-world digital wedding product that replaces scattered messages and printed information with one mobile-first destination.
 
-## Portfolio Sections
+RSVP, maps, schedules, gift guidance, and guest preferences are integrated through Google Forms and localStorage.
 
-- About
-- Capabilities
-- Featured Work
-- Other Projects
-- Professional Perspective
-- Contact
-- Résumé
+**Tech:** JavaScript · Google Forms · Maps · localStorage
+
+## Other Work
+
+- SellCar
+- Bella Moda
+- Auto Center Premium
 
 ## Running Locally
 
 Clone the repository:
 
-```bash
+```bash id="07mzes"
 git clone https://github.com/paulohashisaka/portfolio.git
 ```
 
-Enter the project directory:
+Enter the project:
 
-```bash
+```bash id="k0hdte"
 cd portfolio
 ```
 
 Install dependencies:
 
-```bash
+```bash id="n4h7zk"
 npm install
 ```
 
 Start the development server:
 
-```bash
+```bash id="47q7i8"
 npm run dev
 ```
 
-## Author
+## Contact
 
 **Paulo Hashisaka**  
 Software Engineer based in Japan
 
+- Portfolio: https://paulohashisaka.com
+- Email: hello@paulohashisaka.com 
 - GitHub: https://github.com/paulohashisaka
 - LinkedIn: https://www.linkedin.com/in/paulohashisaka/
-- Portfolio: https://paulohashisaka.com
 
 ## License
 
-This portfolio and its visual design are personal work by Paulo Hashisaka. Please do not reproduce or redistribute the design as your own.
+This portfolio and its visual design are personal work by Paulo Hashisaka.
+
+Please do not reproduce, redistribute, or present the design as your own.

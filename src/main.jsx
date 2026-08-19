@@ -151,8 +151,8 @@ function App() {
       <section className="contact" id="contact">
         <div className="contact-top"><span>05 / CONTACT</span><span>TOKYO TIME — JST</span></div>
         <h2>LET’S BUILD<br /><i>SOMETHING</i><br />THAT MATTERS.</h2>
-        <div className="contact-action"><p>Have a project, an opportunity, or simply want to talk about software?</p><a href="mailto:paulohashisaka@hotmail.com">START A CONVERSATION <ArrowUpRight /></a></div>
-        <footer><a href="#top">Paulo Hashisaka</a><div><a href="mailto:paulohashisaka@hotmail.com">EMAIL <ArrowUpRight /></a><a href="https://github.com/paulohashisaka" target="_blank" rel="noreferrer">GITHUB <ArrowUpRight /></a><a href="https://www.linkedin.com/in/paulohashisaka/" target="_blank" rel="noreferrer">LINKEDIN <ArrowUpRight /></a><a href="/resume.html" target="_blank">RÉSUMÉ <ArrowUpRight /></a></div><span>© {new Date().getFullYear()}</span></footer>
+        <div className="contact-action"><p>Have a project, an opportunity, or simply want to talk about software?</p><a href="mailto:hello@paulohashisaka.com">START A CONVERSATION <ArrowUpRight /></a></div>
+        <footer><a href="#top">Paulo Hashisaka</a><div><a href="mailto:hello@paulohashisaka.com">EMAIL <ArrowUpRight /></a><a href="https://github.com/paulohashisaka" target="_blank" rel="noreferrer">GITHUB <ArrowUpRight /></a><a href="https://www.linkedin.com/in/paulohashisaka/" target="_blank" rel="noreferrer">LINKEDIN <ArrowUpRight /></a><a href="/resume.html" target="_blank">RÉSUMÉ <ArrowUpRight /></a></div><span>© {new Date().getFullYear()}</span></footer>
       </section>
     </main>
   </>
