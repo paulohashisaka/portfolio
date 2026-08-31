@@ -2,6 +2,10 @@
 
 Personal portfolio showcasing selected software engineering projects, technical capabilities, and professional background.
 
+<p align="center">
+  <img src="./assets/portfolio-home.png" alt="Página inicial do portfólio de Paulo Hashisaka" width="900">
+</p>
+
 ## Live
 
 **Portfolio:** https://paulohashisaka.com
