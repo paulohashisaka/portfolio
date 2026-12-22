@@ -211,10 +211,12 @@
   border-color: #11110f;
 }
 
-.project-meta .project-links a:hover {
+.project-meta .project-links a:hover,
+.project-meta .project-links a:focus-visible {
   color: #fff;
-  background: #e4432e;
-  border-color: #e4432e;
+  /* AA red (4.63:1 with white); the brand red #e4432e is only 4.08:1 */
+  background: var(--red-aa);
+  border-color: var(--red-aa);
   transform: none;
 }
 
