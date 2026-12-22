@@ -344,7 +344,9 @@ section[id] {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1100px) {
+/* Keeps the longest Manifesto line ("LAUNCH. BUILT WITH") clear of the right edge until the
+   font reaches its 164px cap; with the default 10.42vw / 15vw it touched the edge from 1101px to ~1650px. */
+@media (min-width: 801px) and (max-width: 1680px) {
   .manifesto-line {
     font-size: 10.2vw;
   }
