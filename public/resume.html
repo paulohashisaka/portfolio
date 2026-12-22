@@ -3,29 +3,319 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Résumé of Paulo Hashisaka, Software Engineer based in Japan." />
-  <title>Paulo Hashisaka — Résumé</title>
+  <title>Paulo Hashisaka — Résumé · Full-Stack Software Engineer, Japan</title>
+  <meta name="description" content="Résumé of Paulo Hashisaka, full-stack software engineer based in Japan building multilingual SaaS products and business applications. Permanent Resident with no work restrictions." />
+  <meta name="author" content="Paulo Hashisaka" />
+  <link rel="canonical" href="https://paulohashisaka.com/resume.html" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Paulo Hashisaka — Résumé" />
+  <meta property="og:description" content="Full-stack software engineer based in Japan, building multilingual SaaS products and business applications." />
+  <meta property="og:url" content="https://paulohashisaka.com/resume.html" />
+  <meta property="og:image" content="https://paulohashisaka.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <style>
-    *{box-sizing:border-box}body{margin:0;background:#e8ff67;color:#11110f;font-family:Arial,sans-serif}a{color:inherit}.page{width:min(100% - 36px,1040px);margin:28px auto;background:#fff;padding:52px}.top{display:grid;grid-template-columns:1fr auto;gap:30px;padding-bottom:30px;border-bottom:2px solid #11110f}.eyebrow,.label,.links{font:700 11px/1.5 monospace;letter-spacing:.06em;text-transform:uppercase}.top h1{margin:10px 0 4px;font-size:clamp(46px,8vw,86px);line-height:.83;letter-spacing:-.075em}.top h1 i{font-family:Georgia,serif;font-weight:400}.top p{margin:16px 0 0;max-width:590px;font-size:16px;line-height:1.5}.status{align-self:start;border:1px solid;padding:14px 16px;font:700 10px/1.5 monospace}.grid{display:grid;grid-template-columns:.72fr 1.5fr;gap:54px;padding-top:40px}.section{margin-bottom:38px}.section h2{margin:0 0 18px;font-size:12px;font-family:monospace;letter-spacing:.1em}.section p{font-size:14px;line-height:1.55;margin:0 0 12px}.facts{display:grid;gap:13px}.fact{padding-bottom:13px;border-bottom:1px solid #ccc}.fact span{display:block;font:700 9px monospace;color:#6a665f;margin-bottom:5px}.fact b{font-size:13px}.skills{display:flex;flex-wrap:wrap;gap:6px}.skills span{border:1px solid #bbb;border-radius:30px;padding:7px 9px;font:700 9px monospace}.project{padding:18px 0;border-top:1px solid #bbb}.project:first-of-type{border-top:2px solid #11110f}.project h3{margin:0 0 8px;font-size:25px;letter-spacing:-.04em}.project p{margin:0 0 10px}.project a{font:700 10px monospace;margin-right:15px}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:38px;padding-top:20px;border-top:1px solid #11110f}.print{position:fixed;right:22px;bottom:22px;padding:12px 18px;border:0;border-radius:30px;background:#11110f;color:#fff;font:700 10px monospace;cursor:pointer}a[data-arrow],button[data-arrow]{display:inline-flex;align-items:center;gap:5px}a[data-arrow]::after,button[data-arrow]::after{content:"";display:inline-block;width:11px;height:11px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5 4h7v7' fill='none' stroke='black' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12 12 4M5 4h7v7' fill='none' stroke='black' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat}button[data-arrow="down"]::after{transform:rotate(135deg)}@media(max-width:700px){.page{width:100%;margin:0;padding:30px 22px}.top,.grid{grid-template-columns:1fr}.grid{gap:10px}.status{display:none}}@media print{body{background:#fff}.page{width:100%;margin:0;padding:28px}.print{display:none}}
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;background:#e8ff67;color:#11110f;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5}
+    a{color:inherit;text-underline-offset:2px}
+    a:focus-visible,button:focus-visible{outline:2px solid #e4432e;outline-offset:3px}
+    .mono,.eyebrow,.label,h2,.meta,.contact-list,.tags li,.print,.toolbar a{font-family:"DM Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .toolbar{width:min(100% - 36px,1040px);margin:22px auto 0;display:flex;justify-content:space-between;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    .toolbar a{text-decoration:none;border-bottom:1px solid}
+    .page{width:min(100% - 36px,1040px);margin:14px auto 28px;background:#fff;padding:52px}
+
+    /* Header */
+    .top{display:grid;grid-template-columns:1fr auto;gap:30px;padding-bottom:26px;border-bottom:2px solid #11110f}
+    .eyebrow{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    .top h1{margin:10px 0 4px;font-size:clamp(46px,8vw,82px);line-height:.85;letter-spacing:-.075em}
+    .top h1 i{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+    .headline{margin:16px 0 0;max-width:620px;font-size:17px;line-height:1.45;font-weight:600;letter-spacing:-.02em}
+    .contact-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:11.5px;font-weight:700}
+    .contact-list a{text-decoration:none;border-bottom:1px solid #bbb}
+    .status{align-self:start;border:1px solid;padding:14px 16px;font:700 10px/1.6 "DM Mono",ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.04em}
+
+    /* Layout */
+    .grid{display:grid;grid-template-columns:minmax(0,.68fr) minmax(0,1.6fr);gap:48px;padding-top:34px}
+    .col-side{order:0}.col-main{order:1}
+    section{margin-bottom:32px}
+    h2{margin:0 0 14px;padding-top:9px;border-top:1px solid #11110f;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+    h3{margin:0;font-size:17px;letter-spacing:-.02em;line-height:1.3}
+    p{margin:0 0 10px}
+    ul{margin:0;padding-left:17px}
+    li{margin:0 0 4px}
+    .meta{display:block;margin:3px 0 8px;font-size:10.5px;font-weight:700;letter-spacing:.03em;color:#57534d;text-transform:uppercase}
+
+    /* Experience & projects */
+    .entry{padding:0 0 16px;margin-bottom:16px;border-bottom:1px solid #d4d2cd}
+    .entry:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+    .entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+    .entry-head time,.entry-head .when{font:700 10.5px "DM Mono",ui-monospace,Menlo,monospace;white-space:nowrap;color:#11110f}
+    .entry .org{font-weight:400;color:#4f4c48}
+    .project dl{display:grid;grid-template-columns:78px 1fr;gap:3px 12px;margin:8px 0 0}
+    .project dt{font:700 9.5px/1.9 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:#57534d}
+    .project dd{margin:0}
+    .note{font-size:12.5px;color:#4f4c48}
+
+    /* Sidebar */
+    .facts{margin:0;display:grid;gap:10px}
+    .facts div{padding-bottom:10px;border-bottom:1px solid #d4d2cd}
+    .facts div:last-child{border-bottom:0;padding-bottom:0}
+    .facts dt{font:700 9.5px "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;color:#57534d;margin-bottom:3px;text-transform:uppercase}
+    .facts dd{margin:0;font-weight:700;font-size:13px;line-height:1.4}
+    .facts dd span{display:block;font-weight:400}
+    .skill-group{margin-bottom:12px}
+    .skill-group h3{font:700 10px "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;color:#11110f}
+    .tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:5px}
+    .tags li{margin:0;border:1px solid #bbb;border-radius:30px;padding:4px 8px;font-size:10px;font-weight:700;line-height:1.3}
+    .plain{list-style:none;padding:0}
+    .plain li{margin-bottom:9px}
+    .plain b{display:block}
+    .plain span{display:block;font-size:12.5px;color:#4f4c48}
+
+    .print{position:fixed;right:22px;bottom:22px;padding:12px 18px;border:0;border-radius:30px;background:#11110f;color:#fff;font-size:10px;font-weight:700;letter-spacing:.04em;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+    .print svg{width:11px;height:11px}
+
+    /* Mobile layout: screen only, so it never applies to the printed page (A4 content width is ~695px). */
+    @media screen and (max-width:760px){
+      body{font-size:14.5px}
+      .toolbar{width:100%;margin:0;padding:16px 22px 0;background:#fff}
+      .page{width:100%;margin:0;padding:22px 22px 90px}
+      .top,.grid{grid-template-columns:1fr}
+      .grid{gap:0}
+      .col-side{order:1}
+      .status{justify-self:start}
+      .project dl{grid-template-columns:1fr;gap:0}
+      .project dt{margin-top:6px}
+    }
+
+    /* Print: dedicated single-column block flow in document order (no page-level grid or flex),
+       so Chrome paginates between entries. Only the small details blocks at the end use an inner
+       grid, and each of those is unbreakable. Target: two A4 pages at 100% scale. */
+    @page{size:A4;margin:11mm 13mm 11mm}
+    @media print{
+      html,body{background:#fff}
+      body{font-size:9pt;line-height:1.36;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      .toolbar,.print{display:none !important}
+      a{text-decoration:none}
+      .page{width:auto;margin:0;padding:0}
+
+      .top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding-bottom:9px}
+      .top>div{flex:1 1 auto;min-width:0}
+      .top h1{font-size:30pt;margin:2px 0 0}
+      .eyebrow{font-size:7.6pt;margin:0}
+      .headline{font-size:10.6pt;margin-top:5px;max-width:none}
+      .contact-list{margin-top:6px;font-size:8pt;gap:2px 14px}
+      .contact-list a{border:0}
+      .status{flex:0 0 auto;font-size:7.2pt;padding:6px 9px;margin:0}
+
+      .grid{display:block;padding-top:8px}
+      .col-main,.col-side{display:block;width:auto}
+
+      section{margin-bottom:9px}
+      h2{font-size:8pt;margin:0 0 5px;padding-top:4px;break-after:avoid;page-break-after:avoid}
+      h2+*{break-before:avoid;page-break-before:avoid}
+      h3{font-size:10pt}
+      p{margin-bottom:4px}
+      ul{padding-left:15px}
+      li{margin-bottom:1px}
+      .meta,.entry-head .when{font-size:7.3pt}
+      .meta{margin:0 0 2px}
+      .entry{padding-bottom:5px;margin-bottom:5px;break-inside:avoid;page-break-inside:avoid}
+      .project dl{grid-template-columns:60px 1fr;gap:0 10px;margin-top:2px}
+      .project dt{font-size:6.7pt;line-height:1.95}
+      .note{font-size:8pt}
+
+      /* Details: three small columns, then skills (three columns of groups), then certificates */
+      .col-side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px;align-items:start}
+      .col-side section{margin-bottom:7px;break-inside:avoid;page-break-inside:avoid}
+      .col-side section[aria-labelledby="eligibility"]{grid-column:1;grid-row:1}
+      .col-side section[aria-labelledby="languages"]{grid-column:2;grid-row:1}
+      .col-side section[aria-labelledby="education"]{grid-column:3;grid-row:1}
+      .col-side section[aria-labelledby="skills"]{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px;row-gap:4px}
+      .col-side section[aria-labelledby="skills"] h2{grid-column:1/-1}
+      .col-side section[aria-labelledby="certificates"]{grid-column:1/-1;grid-row:3;margin-bottom:0}
+      .facts{gap:3px}.facts div{padding-bottom:3px}
+      .facts dt{font-size:6.7pt;margin-bottom:0}.facts dd{font-size:8.2pt;line-height:1.3}
+      .skill-group{margin:0;break-inside:avoid}
+      .skill-group h3{font-size:6.9pt;margin-bottom:2px}
+      .tags{gap:2px 3px}.tags li{font-size:6.9pt;padding:1px 5px}
+      .plain li{margin-bottom:3px}
+      .plain b{font-size:8.4pt;line-height:1.3}
+      .plain span{font-size:7.9pt}
+    }
   </style>
 </head>
 <body>
+  <nav class="toolbar" aria-label="Résumé navigation"><a href="/">← Portfolio</a><span>Résumé · December 2026</span></nav>
   <main class="page">
-    <header class="top"><div><span class="eyebrow">Software Engineer · Japan</span><h1>Paulo<br><i>Hashisaka</i></h1><p>I build thoughtful digital products where clear design meets reliable engineering, with a focus on modern and multilingual web applications.</p></div><div class="status">Permanent Resident<br>No Work Restrictions</div></header>
-    <div class="grid">
-      <aside>
-        <section class="section"><h2>PROFILE</h2><p>Product-minded Software Engineer with a multidisciplinary background in leadership, recruiting, training, interpretation, and entrepreneurship. Advanced professional Japanese proficiency and extensive experience working across cultures in Japan.</p></section>
-        <section class="section"><h2>DETAILS</h2><div class="facts"><div class="fact"><span>LOCATION</span><b>Japan</b></div><div class="fact"><span>LANGUAGE</span><b>Japanese — Advanced Professional Proficiency</b></div><div class="fact"><span>WORK STATUS</span><b>Permanent Resident — No Work Restrictions</b></div></div></section>
-        <section class="section"><h2>TECHNOLOGIES</h2><div class="skills"><span>React</span><span>JavaScript</span><span>Vite</span><span>CSS</span><span>Supabase</span><span>PostgreSQL</span><span>RLS</span><span>Authentication</span><span>APIs</span><span>i18n</span><span>GSAP</span><span>Accessibility</span></div></section>
-        <section class="section"><h2>BACKGROUND</h2><div class="skills"><span>Leadership</span><span>Recruiting</span><span>Training</span><span>Interpretation</span><span>Entrepreneurship</span></div></section>
-      </aside>
+    <header class="top">
       <div>
-        <section class="section"><h2>SELECTED ENGINEERING WORK</h2><article class="project"><h3>Scheduling App</h3><p>Bilingual scheduling platform centralizing booking, availability, authentication, and administrative workflows, with PostgreSQL Row Level Security and database-level double-booking protection.</p><a data-arrow href="https://agendamento-app-giguibi.netlify.app/">LIVE</a><a data-arrow href="https://github.com/paulohashisaka/agendamento-app">SOURCE</a></article><article class="project"><h3>Compile o Futuro</h3><p>Responsive React experience using GSAP and ScrollTrigger to translate a complex institutional offering into a clear, accessible product journey.</p><a data-arrow href="https://devclub-compile-o-futuro.vercel.app/">LIVE</a><a data-arrow href="https://github.com/paulohashisaka/devclub-compile-o-futuro">SOURCE</a></article><article class="project"><h3>iMarriage</h3><p>Mobile-first digital wedding product integrating RSVP, maps, schedule, guest guidance, Google Forms, and localStorage around a real user need.</p><a data-arrow href="https://paulohashisaka.github.io/iMarriage/">LIVE</a><a data-arrow href="https://github.com/paulohashisaka/iMarriage">SOURCE</a></article></section>
+        <p class="eyebrow">Software Engineer · Full-Stack · Japan</p>
+        <h1>Paulo <i>Hashisaka</i></h1>
+        <p class="headline">Full-stack software engineer based in Japan, building multilingual SaaS products and business applications.</p>
+        <ul class="contact-list" aria-label="Contact">
+          <li><a href="mailto:hello@paulohashisaka.com">hello@paulohashisaka.com</a></li>
+          <li><a href="https://paulohashisaka.com/">paulohashisaka.com</a></li>
+          <li><a href="https://github.com/paulohashisaka">github.com/paulohashisaka</a></li>
+          <li><a href="https://www.linkedin.com/in/paulohashisaka/">linkedin.com/in/paulohashisaka</a></li>
+        </ul>
       </div>
+      <p class="status">Permanent Resident<br>No Work Restrictions<br>Japan</p>
+    </header>
+
+    <div class="grid">
+      <div class="col-main">
+        <section aria-labelledby="summary">
+          <h2 id="summary">Summary</h2>
+          <p>Full-stack software engineer and independent business owner based in Japan since 2000. I build multilingual SaaS platforms, custom web applications, and business websites, from requirements and database design to deployment and maintenance.</p>
+          <p>Working professionally as a software engineer since June 2026. This builds on more than a decade of other professional experience in Japan, across business operations, sales management, technical education, design, and multicultural communication, which helps me translate real business needs into practical digital products.</p>
+        </section>
+
+        <section aria-labelledby="experience">
+          <h2 id="experience">Software Engineering Experience</h2>
+
+          <article class="entry">
+            <div class="entry-head"><h3>Software Engineer / Full-Stack Developer <span class="org">— GIGUIBI (independent business)</span></h3><span class="when">Jun 2026 – Present</span></div>
+            <span class="meta">Start of professional software engineering work</span>
+            <ul>
+              <li>Deliver web applications and SaaS products end to end: requirements, UI/UX, database design, implementation, authentication and authorization, testing, deployment, and maintenance.</li>
+              <li><b>YOYAKU</b> (Jul 2026 – Present): multilingual, multi-tenant booking and business-management SaaS built with React, Supabase, PostgreSQL, and Row Level Security.</li>
+              <li><b>AZ Corporation</b> (Oct 2026 – Present): commercial WordPress website with a vehicle catalog for a used-vehicle and auto-parts exporter; delivered, with maintenance ongoing.</li>
+              <li><b>Compile o Futuro</b> (Jul 2026): DevClub contest project; responsive, animated React web experience using GSAP and ScrollTrigger.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section aria-labelledby="other-experience">
+          <h2 id="other-experience">Other Professional Experience</h2>
+          <article class="entry">
+            <div class="entry-head"><h3>Multilingual Technical Instructor <span class="org">— Independent / GIGUIBI</span></h3><span class="when">Oct 2018 – Present</span></div>
+            <ul>
+              <li>Deliver technical and safety training, breaking complex procedures into clear, teachable steps.</li>
+              <li>Provide multilingual communication, translation, and learner support.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head"><h3>Creative Media, Graphic Design &amp; Branding <span class="org">— GIGUIBI</span></h3><span class="when">Apr 2016 – Mar 2026</span></div>
+            <ul>
+              <li>Creative direction, graphic and editorial design, branding, and digital content.</li>
+              <li>Gathered client requirements and managed projects through to delivery.</li>
+            </ul>
+          </article>
+
+          <article class="entry">
+            <div class="entry-head"><h3>Business Operations, Sales Management &amp; Digital Transformation <span class="org">— Arisatech Corporation</span></h3><span class="when">Apr 2013 – Mar 2023</span></div>
+            <span class="meta">Sales Manager from Jan 2020</span>
+            <ul>
+              <li>Contributed to the company’s growth from fewer than 100 staff to approximately 240.</li>
+              <li>Helped raise contract billing rates from ¥1,500/hour to ¥2,100/hour (+40%).</li>
+              <li>Helped digitize paper-based operations, including the rollout of online payslips for approximately 240 staff.</li>
+              <li>Recruited, trained, and managed multicultural workers; managed client relationships.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section aria-labelledby="work">
+          <h2 id="work">Selected Engineering Work</h2>
+
+          <article class="entry project">
+            <div class="entry-head"><h3>YOYAKU by GIGUIBI</h3><span class="when">Jul 2026 – Present</span></div>
+            <span class="meta">Own SaaS product · Multi-tenant booking &amp; business management</span>
+            <dl>
+              <dt>Problem</dt><dd>Appointment-based businesses juggle bookings, staff schedules, and customer records across disconnected tools and languages.</dd>
+              <dt>Solution</dt><dd>Multi-tenant SaaS with branded online booking pages, customer and staff management, scheduling, authentication, and business administration. Tenant-level data isolation with PostgreSQL Row Level Security and database-backed booking safeguards.</dd>
+              <dt>Testing</dt><dd>700+ automated tests (Node test runner, in-memory PostgreSQL via PGlite) covering database migrations, RPCs, and Row Level Security for each user role, plus frontend screens in Portuguese and Japanese.</dd>
+              <dt>Stack</dt><dd>React, JavaScript, Vite, Supabase, PostgreSQL, RLS, i18n (multilingual), Netlify, Git/GitHub</dd>
+              <dt>Outcome</dt><dd>Live product with a public demo business. An earlier version was deployed in a real shop, and that experience informs ongoing improvements.</dd>
+              <dt>Link</dt><dd><a href="https://giguibi.app/">giguibi.app</a></dd>
+            </dl>
+          </article>
+
+          <article class="entry project">
+            <div class="entry-head"><h3>AZ Corporation</h3><span class="when">Oct 2026 – Present</span></div>
+            <span class="meta">Client work · Commercial WordPress website · Automotive &amp; export</span>
+            <dl>
+              <dt>Problem</dt><dd>A Japanese used-vehicle and auto-parts exporter needed a professional website and a simple way to publish and update its inventory.</dd>
+              <dt>Solution</dt><dd>WordPress website with a customized theme: responsive vehicle catalog, individual vehicle pages, image and listing management, SOLD status, and WhatsApp inquiry flows.</dd>
+              <dt>Stack</dt><dd>WordPress, PHP (customization), HTML, CSS, XServer, Google Search Console</dd>
+              <dt>Outcome</dt><dd>Delivered and live; the client manages inventory from a smartphone or computer. Maintenance ongoing.</dd>
+              <dt>Link</dt><dd><a href="https://azcorporation.jp/">azcorporation.jp</a></dd>
+            </dl>
+          </article>
+
+          <article class="entry project">
+            <div class="entry-head"><h3>Compile o Futuro</h3><span class="when">Jul 2026</span></div>
+            <span class="meta">DevClub Contest Project · Interactive web experience</span>
+            <dl>
+              <dt>Problem</dt><dd>An institutional offering spanning learning, community, career, and publishing was hard to grasp at a glance.</dd>
+              <dt>Solution</dt><dd>Responsive React experience with purposeful GSAP and ScrollTrigger animation that keeps content accessible.</dd>
+              <dt>Stack</dt><dd>React, JavaScript, Vite, GSAP, ScrollTrigger, CSS, Vercel</dd>
+              <dt>Links</dt><dd><a href="https://devclub-compile-o-futuro.vercel.app/">devclub-compile-o-futuro.vercel.app</a> · <a href="https://github.com/paulohashisaka/devclub-compile-o-futuro">source</a></dd>
+            </dl>
+          </article>
+
+          <article class="entry project">
+            <div class="entry-head"><h3>iMarriage</h3><span class="when">May 2026</span></div>
+            <span class="meta">Personal project · Real-world digital invitation</span>
+            <dl>
+              <dt>Problem</dt><dd>Wedding information was scattered across messages and printed material.</dd>
+              <dt>Solution</dt><dd>Mobile-first invitation with RSVP, maps, schedule, gift guidance, and guest preferences.</dd>
+              <dt>Stack</dt><dd>HTML, CSS, JavaScript, Google Forms, localStorage, GitHub Pages</dd>
+              <dt>Links</dt><dd><a href="https://paulohashisaka.github.io/iMarriage/">paulohashisaka.github.io/iMarriage</a> · <a href="https://github.com/paulohashisaka/iMarriage">source</a></dd>
+            </dl>
+          </article>
+          <p class="note">More concept projects (SellCar, Bella Moda, Auto Center Premium) at <a href="https://paulohashisaka.com/#work">paulohashisaka.com</a>.</p>
+        </section>
+      </div>
+
+      <aside class="col-side" aria-label="Details">
+        <section aria-labelledby="eligibility">
+          <h2 id="eligibility">Work Eligibility</h2>
+          <dl class="facts">
+            <div><dt>Location</dt><dd>Japan</dd></div>
+            <div><dt>Status</dt><dd>Permanent Resident — No Work Restrictions</dd></div>
+            <div><dt>Work style</dt><dd>Remote preferred<span>Tokyo on-site 1–2 days/week negotiable</span></dd></div>
+            <div><dt>Open to</dt><dd>Full-time · Freelance / contract</dd></div>
+          </dl>
+        </section>
+
+        <section aria-labelledby="skills">
+          <h2 id="skills">Skills</h2>
+          <div class="skill-group"><h3>Frontend</h3><ul class="tags"><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vite</li><li>Responsive design</li></ul></div>
+          <div class="skill-group"><h3>Backend &amp; Data</h3><ul class="tags"><li>Supabase</li><li>PostgreSQL</li><li>Authentication</li><li>Row Level Security</li><li>APIs</li></ul></div>
+          <div class="skill-group"><h3>Product &amp; Delivery</h3><ul class="tags"><li>UI/UX</li><li>Accessibility</li><li>Multilingual i18n</li><li>Git/GitHub</li><li>WordPress</li></ul></div>
+          <div class="skill-group"><h3>Hosting &amp; Tools</h3><ul class="tags"><li>Netlify</li><li>Vercel</li><li>GitHub Pages</li><li>XServer</li><li>Google Search Console</li></ul></div>
+          <div class="skill-group"><h3>Working knowledge</h3><ul class="tags"><li>Node.js (coursework)</li><li>PHP (WordPress customization)</li><li>MongoDB (hands-on use)</li><li>Docker (hands-on use)</li></ul></div>
+          <div class="skill-group"><h3>Professional</h3><ul class="tags"><li>Requirements gathering</li><li>Client communication</li><li>Training</li><li>Recruiting</li><li>Team management</li><li>Translation</li></ul></div>
+        </section>
+
+        <section aria-labelledby="languages">
+          <h2 id="languages">Languages</h2>
+          <dl class="facts">
+            <div><dt>Portuguese</dt><dd>Native</dd></div>
+            <div><dt>Japanese</dt><dd>Advanced professional proficiency</dd></div>
+            <div><dt>English · Spanish</dt><dd>Professional communication<span>Capable of multilingual technical instruction</span></dd></div>
+          </dl>
+        </section>
+
+        <section aria-labelledby="education">
+          <h2 id="education">Education &amp; Training</h2>
+          <ul class="plain">
+            <li><b>DevClub — Full-Stack Web Development</b><span>Online professional training · Mar – Dec 2026</span></li>
+            <li><b>Vocational training center, Gunma — NC Lathe &amp; CAD</b><span>Apr – Dec 2012</span></li>
+            <li><b>High school diploma</b><span>Brazil · 1997 – 1999</span></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="certificates">
+          <h2 id="certificates">Course Certificates</h2>
+          <p class="note">DevClub: HTML · Intermediate CSS · Git &amp; GitHub · JavaScript · Node.js · CSS Grid Layout · Async/Await</p>
+        </section>
+      </aside>
     </div>
-    <footer class="links"><a data-arrow href="mailto:hello@paulohashisaka.com">Email</a><a data-arrow href="https://github.com/paulohashisaka">GitHub</a><a data-arrow href="https://www.linkedin.com/in/paulohashisaka/">LinkedIn</a></footer>
   </main>
-  <button class="print" data-arrow="down" onclick="window.print()">PRINT / SAVE PDF</button>
+  <button class="print" type="button" onclick="window.print()">PRINT / SAVE PDF <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
 </body>
 </html>
