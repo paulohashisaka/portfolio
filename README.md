@@ -1,102 +1,114 @@
 # Paulo Hashisaka — Software Engineer Portfolio
 
-Personal portfolio showcasing selected software engineering projects, technical capabilities, and professional background.
+Full-stack software engineer based in Japan, building multilingual SaaS products and business applications.
 
 <p align="center">
-  <img src="./assets/portfolio-home.png" alt="Página inicial do portfólio de Paulo Hashisaka" width="900">
+  <img src="./assets/portfolio-home.png" alt="Paulo Hashisaka portfolio homepage" width="900">
 </p>
 
 ## Live
 
-**Portfolio:** https://paulohashisaka.com
+- **Portfolio:** https://paulohashisaka.com/
+- **Résumé:** https://paulohashisaka.com/resume.html
 
 ## About
 
-I’m a Software Engineer based in Japan, focused on turning real needs into clear, useful, and carefully built digital products.
+I’m a full-stack software engineer and independent business owner based in Japan since 2000. I build multilingual SaaS platforms, custom web applications, and business websites.
 
-My background in leadership, recruiting, training, interpretation, and entrepreneurship gives me a broader perspective on people, products, and business—and helps me approach software with strong communication, ownership, and product thinking.
+My background in business operations, technical education, design, and multicultural communication helps me translate real business needs into practical digital products.
+
+- **Location:** Japan
+- **Work status:** Permanent Resident — No Work Restrictions
+- **Open to:** full-time roles and freelance / contract projects
 
 ## Tech Stack
 
-- React
-- JavaScript
-- Vite
-- CSS
-- Supabase
-- PostgreSQL
-- Authentication
-- Row Level Security
-- i18n
-- Responsive UI
-- Accessibility
-- GSAP
-- ScrollTrigger
+- **Frontend:** React, TypeScript, JavaScript, HTML/CSS, Vite
+- **Backend & Data:** Supabase, PostgreSQL, Authentication, Row Level Security (RLS), APIs
+- **Product & Delivery:** UI/UX, accessibility, multilingual i18n, Git/GitHub, responsive design, WordPress
+- **Also worked with:** Node.js (coursework), PHP (WordPress customization), MongoDB and Docker (hands-on use)
 
-## Featured Projects
+## Projects
 
-### Scheduling App
+### Own product
 
-A bilingual scheduling platform that centralizes customer booking, availability, authentication, and administrative workflows.
+#### YOYAKU by GIGUIBI — Multi-tenant SaaS · Booking & Business Management
 
-Built with React, Supabase, PostgreSQL, and Row Level Security, including database-level protection against double booking.
+A multilingual, multi-tenant SaaS platform for appointment-based businesses. YOYAKU brings online booking, customer and staff management, scheduling, authentication, and business administration into one product. Built around tenant-level data isolation and database-backed booking safeguards, with ongoing improvements informed by real-world deployment.
 
-**Tech:** React · Vite · Supabase · PostgreSQL · RLS · PT/JP i18n
+**Tech:** React · JavaScript · Vite · Supabase · PostgreSQL / RLS · i18n · Netlify
+**Live product:** https://giguibi.app/
 
-### Compile o Futuro
+The current YOYAKU source code is private. The public repository [agendamento-app](https://github.com/paulohashisaka/agendamento-app) contains the **previous version** of the booking app and is linked only as such.
 
-A responsive React experience that transforms a complex institutional offering into a clear and memorable user journey.
+### Commercial work
 
-GSAP and ScrollTrigger are used purposefully to connect learning, community, career, and publishing while maintaining accessibility.
+#### AZ Corporation — Commercial WordPress Website · Automotive & Export
 
-**Tech:** React · JavaScript · GSAP · ScrollTrigger · CSS
+A commercial WordPress website for a Japanese used-vehicle and auto-parts exporter. Delivered a responsive vehicle catalog, individual vehicle pages, image and listing management, SOLD status, and WhatsApp inquiry flows, enabling the client to manage inventory from a smartphone or computer.
 
-### iMarriage
+**Tech:** WordPress · PHP (customization) · HTML · CSS · XServer · Google Search Console
+**Live website:** https://azcorporation.jp/
 
-A real-world digital wedding product that replaces scattered messages and printed information with one mobile-first destination.
+### Personal project (real-world use)
 
-RSVP, maps, schedules, gift guidance, and guest preferences are integrated through Google Forms and localStorage.
+#### iMarriage — Real-world digital invitation
+
+A digital wedding invitation that replaces scattered messages and printed information with one mobile-first destination: RSVP, maps, schedule, gift guidance, and guest preferences, integrated through Google Forms and localStorage.
 
 **Tech:** JavaScript · Google Forms · Maps · localStorage
+**Live:** https://paulohashisaka.github.io/iMarriage/ · **Source:** https://github.com/paulohashisaka/iMarriage
 
-## Other Work
+### Contest project
 
-- SellCar
-- Bella Moda
-- Auto Center Premium
+#### Compile o Futuro — DevClub Contest Project
+
+An interactive web experience built for a DevClub competition. It transforms a complex institutional offering into a clear, memorable user journey, using GSAP and ScrollTrigger purposefully without compromising accessibility.
+
+**Tech:** React · JavaScript · GSAP · ScrollTrigger · CSS
+**Live:** https://devclub-compile-o-futuro.vercel.app/ · **Source:** https://github.com/paulohashisaka/devclub-compile-o-futuro
+
+### Concept projects
+
+| Project | Description | Live | Source |
+| --- | --- | --- | --- |
+| SellCar | Bilingual (PT · JP) automotive landing page | [Live](https://paulohashisaka.github.io/sellcar-landing-page/) | [GitHub](https://github.com/paulohashisaka/sellcar-landing-page) |
+| Bella Moda | Boutique landing page | [Live](https://paulohashisaka.github.io/loja-roupa/) | [GitHub](https://github.com/paulohashisaka/loja-roupa) |
+| Auto Center Premium | Repair-shop landing page | [Live](https://paulohashisaka.github.io/oficina-mecanica/) | [GitHub](https://github.com/paulohashisaka/oficina-mecanica) |
 
 ## Running Locally
 
-Clone the repository:
-
-```bash id="07mzes"
+```bash
 git clone https://github.com/paulohashisaka/portfolio.git
-```
-
-Enter the project:
-
-```bash id="k0hdte"
 cd portfolio
-```
-
-Install dependencies:
-
-```bash id="n4h7zk"
-npm install
-```
-
-Start the development server:
-
-```bash id="47q7i8"
+npm ci
 npm run dev
 ```
 
+### Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+`npm run build` runs the Vite client build, a small SSR build of `src/entry-server.jsx`, and `scripts/prerender.mjs`, which writes the rendered markup into `dist/index.html`. The page is therefore readable and indexable before JavaScript loads; the client then hydrates it. No extra dependencies are required.
+
+### Project structure
+
+- `src/App.jsx` — page content and project data (numbering is derived from the data order)
+- `src/main.jsx` — client entry (hydrates the prerendered markup)
+- `src/entry-server.jsx`, `scripts/prerender.mjs` — build-time prerender
+- `public/resume.html` — standalone résumé (print / A4 PDF ready)
+- `public/robots.txt`, `public/sitemap.xml` — SEO files
+
 ## Contact
 
-**Paulo Hashisaka**  
-Software Engineer based in Japan
+**Paulo Hashisaka**
+Full-stack software engineer based in Japan
 
-- Portfolio: https://paulohashisaka.com
-- Email: hello@paulohashisaka.com 
+- Portfolio: https://paulohashisaka.com/
+- Email: hello@paulohashisaka.com
 - GitHub: https://github.com/paulohashisaka
 - LinkedIn: https://www.linkedin.com/in/paulohashisaka/
 
