@@ -75,8 +75,8 @@ const projectData = [
     title: 'Bella Moda', eyebrow: 'Boutique landing page · Retail',
     description: 'Solves the need for a small boutique to present its collections and build credibility online. The page brings together brand positioning, categories, testimonials, FAQs, gallery, and contact information in a polished storefront experience.',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'Accessible UI'],
-    thumbnail: '/project-fashion.jpg', width: 1270, height: 714,
-    alt: 'Bella Moda boutique landing page preview',
+    thumbnail: '/project-bella-moda.webp', width: 1600, height: 1200,
+    alt: 'Bella Moda boutique landing page hero with the headline “Elegância e estilo em cada peça” beside a model with long wavy hair',
     live: 'https://paulohashisaka.github.io/loja-roupa/',
     links: [
       { label: 'Live demo', href: 'https://paulohashisaka.github.io/loja-roupa/', primary: true },
